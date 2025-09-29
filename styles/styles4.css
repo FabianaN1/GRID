@@ -1,0 +1,69 @@
+:root {
+--cor1: #ba01ff;
+--cor2: #660c4b;
+--cor3: #ece57b;
+--cor4: #db7f29;
+--cor5: #a01070;
+--cor6: #3fa199;
+--cor7: #945a24;
+--cor8: #220a8d;
+--cor9: #e2d411;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, 200px);
+    grid-template-rows: repeat(6, 100px) ;
+    gap: 10px;
+}
+
+.div {
+text-align: center;
+}
+
+.box1{
+    grid-column: 1/5;
+    grid-row: 1/2;
+    background-color: var(--cor1);
+}
+
+.box2{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: var(--cor2);
+}
+.box3{
+    grid-column: 2/4;
+    grid-row: 2/4;
+    background-color: var(--cor3);
+}
+.box4{
+    grid-column: 4/5;
+    grid-row: 2/3;
+    background-color: var(--cor4);
+}
+.box5{
+    grid-column: 1/2;
+    grid-row: 3/5;
+    background-color: var(--cor5);
+}
+.box6{
+    grid-column: 4/5;
+    grid-row: 3/4;
+    background-color: var(--cor6);
+}
+.box7{
+    grid-column: 2/5;
+    grid-row: 4/5;
+    background-color: var(--cor7);
+}
+.box8{
+    grid-column: 1/4;
+    grid-row: 5/6;
+    background-color: var(--cor8);
+}
+.box9{
+    grid-column: 4/5;
+    grid-row: 5/6;
+    background-color: var(--cor9);
+}

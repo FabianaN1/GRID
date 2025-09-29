@@ -1,0 +1,53 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(6, 100px);
+    gap: 10px;
+    text-align: center;
+    grid-template-areas: 
+                        "header header header header"
+                        "sidebar title title title title"
+                        "sidebar article1 article2 article3"
+                        "sidebar article1 article2 article3"
+                        "sidebar article1 article2 article3"
+                        "footer footer footer footer"
+                        
+
+.header {
+    grid-area: header;
+    background-color: rgb(red, green, blue);
+  
+}
+
+div {
+        align-content: center;
+}
+
+.sidebar{
+    grid-area: sidebar;
+    background-color: burlywood;
+}
+
+.title {
+    grid-area: title;
+    background-color: cadetblue;
+}
+.article1 {
+    grid-area: article1;
+    background-color: bisque;
+}
+
+.article2 {
+    grid-area: article2;
+    background-color: cornflowerblue;
+}
+
+.article 3 {
+    grid-area: article3;
+    background-color
+}
+
+.footer {
+    grid-area: footer;
+    background-color: blueviolet;
+}
